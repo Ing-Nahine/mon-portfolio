@@ -5,7 +5,7 @@
 ###  Étudiant en Génie Informatique & Télécoms (Cycle Ingénieur) | EPAC - Bénin
 ###  Passionné de Cybersécurité |  Admin Système & Réseau |  IA |  Développeur Backend Django
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](linkedin.com/in/nahine-gbabli-mathieu-1bb948333)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nahine-gbabli-mathieu-1bb948333/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3By2LjfT1IRHuKaTMjqCLC9g%3D%3D)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-red?style=for-the-badge&logo=tryhackme)](https://tryhackme.com/p/Nahine)
 [![Email](https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail)](mailto:combarinahine@gmail.com)
 
@@ -168,7 +168,7 @@ Je recherche activement un **stage en Administration Système, Réseaux ou Cyber
 ##  Me Contacter
 
 -  **Email :** [combarinahine@gmail.com](mailto:combarinahine@gmail.com)
--  **LinkedIn :** [Nahine GBABLI MATHIEU](linkedin.com/in/nahine-gbabli-mathieu-1bb948333)
+-  **LinkedIn :** [Nahine GBABLI MATHIEU](https://www.linkedin.com/in/nahine-gbabli-mathieu-1bb948333/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3By2LjfT1IRHuKaTMjqCLC9g%3D%3D)
 -  **GitHub :** [github.com/Ing-Nahine](https://github.com/Ing-Nahine)
 -  **TryHackMe :** [Nahine](https://tryhackme.com/p/Nahine)
 -  **HackTheBox :** [Nahine](https://app.hackthebox.com/profile/#2856841)
